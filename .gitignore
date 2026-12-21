@@ -2,3 +2,8 @@
 __pycache__/
 *.pyc
 output/
+logs/
+secrets/
+.env
+*.lock
+cron.log
